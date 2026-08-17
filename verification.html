@@ -1,0 +1,223 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Identity Verification — VoteReach</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+
+<body class="verification-page">
+
+    <!-- TOP BAR -->
+    <nav class="verification-nav">
+
+        <a href="register.html" class="verify-back">
+            ← Back
+        </a>
+
+        <div class="verify-logo">
+            <div class="logo-icon">✓</div>
+            <span>VoteReach</span>
+        </div>
+
+        <div class="step-indicator">
+            Step <strong>3</strong> of 4
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN -->
+    <main class="verification-container">
+
+        <!-- LEFT INFORMATION -->
+        <section class="verification-info">
+
+            <div class="verify-badge">
+                🔐 Secure verification
+            </div>
+
+            <h1>
+                Let's verify
+                <span>your identity.</span>
+            </h1>
+
+            <p>
+                A quick verification helps protect your voting
+                access and ensures that only the eligible voter
+                can continue.
+            </p>
+
+
+            <!-- PROGRESS -->
+            <div class="verification-progress">
+
+                <div class="progress-item completed">
+
+                    <div class="progress-icon">
+                        ✓
+                    </div>
+
+                    <div>
+                        <strong>Voter details</strong>
+                        <small>Information submitted</small>
+                    </div>
+
+                </div>
+
+
+                <div class="progress-line"></div>
+
+
+                <div class="progress-item active">
+
+                    <div class="progress-icon">
+                        2
+                    </div>
+
+                    <div>
+                        <strong>Live verification</strong>
+                        <small>Verify your identity</small>
+                    </div>
+
+                </div>
+
+
+                <div class="progress-line"></div>
+
+
+                <div class="progress-item">
+
+                    <div class="progress-icon">
+                        3
+                    </div>
+
+                    <div>
+                        <strong>Eligibility check</strong>
+                        <small>Confirm access</small>
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <div class="privacy-box">
+
+                <div class="privacy-icon">
+                    🛡
+                </div>
+
+                <div>
+                    <strong>Privacy-first</strong>
+
+                    <p>
+                        This prototype demonstrates the verification
+                        experience without collecting real biometric
+                        information.
+                    </p>
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- CAMERA CARD -->
+        <section class="camera-section">
+
+            <div class="camera-card">
+
+                <div class="camera-header">
+
+                    <div>
+                        <h2>Live verification</h2>
+
+                        <p>
+                            Position your face inside the frame
+                        </p>
+                    </div>
+
+                    <div class="camera-status">
+                        ● Ready
+                    </div>
+
+                </div>
+
+
+                <!-- CAMERA FRAME -->
+                <div class="camera-frame">
+
+                    <div class="camera-corner top-left"></div>
+                    <div class="camera-corner top-right"></div>
+                    <div class="camera-corner bottom-left"></div>
+                    <div class="camera-corner bottom-right"></div>
+
+                    <div class="face-placeholder">
+
+                        <div class="face-circle">
+                            <div class="face-head"></div>
+                            <div class="face-body"></div>
+                        </div>
+
+                    </div>
+
+
+                    <div class="camera-message">
+                        Position your face within the frame
+                    </div>
+
+                </div>
+
+
+                <div class="camera-tips">
+
+                    <div>
+                        <span>☀</span>
+                        Good lighting
+                    </div>
+
+                    <div>
+                        <span>◉</span>
+                        Look at camera
+                    </div>
+
+                    <div>
+                        <span>✓</span>
+                        Remove mask
+                    </div>
+
+                </div>
+
+
+                <a href="status.html" class="verify-button">
+                    Verify Identity
+                    <span>→</span>
+                </a>
+
+
+                <p class="camera-note">
+                    Demo interaction • No real biometric data is collected
+                </p>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="verify-footer">
+        <span>© 2026 VoteReach</span>
+        <span>Prototype • Not an actual election voting system</span>
+    </footer>
+
+</body>
+</html>

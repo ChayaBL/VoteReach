@@ -1,0 +1,263 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>OTP Verification — VoteReach</title>
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet"
+    >
+</head>
+
+<body class="otp-page">
+
+    <!-- NAVBAR -->
+
+    <nav class="otp-nav">
+
+        <a href="login.html" class="otp-back">
+            ← Back to login
+        </a>
+
+        <div class="otp-logo">
+
+            <div class="logo-icon">
+                ✓
+            </div>
+
+            <span>VoteReach</span>
+
+        </div>
+
+        <div class="otp-secure">
+            🔐 Secure verification
+        </div>
+
+    </nav>
+
+
+    <!-- MAIN -->
+
+    <main class="otp-container">
+
+        <section class="otp-card">
+
+            <div class="otp-icon">
+                ✉
+            </div>
+
+            <div class="otp-badge">
+                IDENTITY VERIFICATION
+            </div>
+
+            <h1>
+                Verify your
+                <span>mobile number.</span>
+            </h1>
+
+            <p class="otp-description">
+                We've sent a one-time verification code to the
+                mobile number linked to your voter account.
+            </p>
+
+
+            <!-- NUMBER -->
+
+            <div class="masked-number">
+
+                <span>+91 ••••••</span>
+                <strong>4821</strong>
+
+                <a href="login.html">
+                    Change
+                </a>
+
+            </div>
+
+
+            <!-- OTP BOXES -->
+
+            <label class="otp-label">
+                Enter 6-digit OTP
+            </label>
+
+            <div class="otp-inputs">
+
+                <input type="text" maxlength="1" value="•">
+                <input type="text" maxlength="1">
+                <input type="text" maxlength="1">
+                <input type="text" maxlength="1">
+                <input type="text" maxlength="1">
+                <input type="text" maxlength="1">
+
+            </div>
+
+
+            <div class="otp-timer">
+
+                <span>
+                    Code expires in
+                </span>
+
+                <strong>
+                    00:42
+                </strong>
+
+            </div>
+
+
+            <!-- VERIFY -->
+
+            <a href="identity.html" class="otp-button">
+                Verify & continue
+                <span>→</span>
+            </a>
+
+
+            <!-- RESEND -->
+
+            <div class="resend-row">
+
+                <span>
+                    Didn't receive the code?
+                </span>
+
+                <button>
+                    Resend OTP
+                </button>
+
+            </div>
+
+
+            <!-- SECURITY -->
+
+            <div class="otp-security">
+
+                <div class="security-small-icon">
+                    🛡
+                </div>
+
+                <div>
+
+                    <strong>
+                        Your information is protected
+                    </strong>
+
+                    <p>
+                        OTP verification is used only to demonstrate
+                        secure account access in this prototype.
+                    </p>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- SIDE INFO -->
+
+        <section class="otp-side">
+
+            <div class="side-badge">
+                WHY THIS STEP?
+            </div>
+
+            <h2>
+                One secure step before
+                accessing your voter journey.
+            </h2>
+
+            <p>
+                VoteReach uses layered verification to help ensure
+                that the person accessing the application is the
+                legitimate account holder.
+            </p>
+
+
+            <div class="security-steps">
+
+                <div class="security-step">
+
+                    <div class="step-number">
+                        01
+                    </div>
+
+                    <div>
+                        <strong>
+                            Mobile verification
+                        </strong>
+
+                        <small>
+                            Confirm access to your registered number.
+                        </small>
+                    </div>
+
+                </div>
+
+
+                <div class="security-step">
+
+                    <div class="step-number">
+                        02
+                    </div>
+
+                    <div>
+                        <strong>
+                            Voter identity
+                        </strong>
+
+                        <small>
+                            Confirm voter identity details.
+                        </small>
+                    </div>
+
+                </div>
+
+
+                <div class="security-step">
+
+                    <div class="step-number">
+                        03
+                    </div>
+
+                    <div>
+                        <strong>
+                            Live verification
+                        </strong>
+
+                        <small>
+                            Complete the final identity check.
+                        </small>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <footer class="otp-footer">
+
+        <span>
+            © 2026 VoteReach
+        </span>
+
+        <span>
+            Prototype • Not an actual election voting system
+        </span>
+
+    </footer>
+
+</body>
+</html>
